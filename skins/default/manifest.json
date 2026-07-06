@@ -1,0 +1,8 @@
+{
+  "id": "default",
+  "name": "Terry Default",
+  "author": "myLittleMi 기반",
+  "version": "0.1.0",
+  "animationDir": "animation",
+  "speechBubble": "speech_bubble.png"
+}
